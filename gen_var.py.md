@@ -7,18 +7,24 @@ As described in the documentation for generating a mesh, new data sources can be
 
 Depending on what you all the new data, several parts of this script may need to be edited to use the new data. Below is an example to include a new geothermal flux field. This editing comes after adding a new entry in DataFactory called ```get_qgeo_schroeder```.
 
-1. Call the DataFactory function
+1. Call the DataFactory function:
+
    ``` q_geo_schroed = DataFactory.get_qgeo_schroeder(thklim = 0.0) ```
 
-2. Use that to call DataInput
+2. Use that to call DataInput:
+
    ``` sch= DataInput(q_geo_schroed,  mesh=mesh) ```
 
-3. Use get_expression to extract the data values
+3. Use get_expression to extract the data values:
+
    ``` q_geo_sch = sch.get_expression("q_geo_schroed", near=False)```
    
-4. Initialize the values
+4. Initialize the values:
+
+``` model.init_q_geo(q_geo_sch) ```
    
 5. Add it to the list of variables to save
+
    ``` lst = [model.S,
           model.B,
           model.mask,
