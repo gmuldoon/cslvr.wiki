@@ -20,15 +20,5 @@ Depending on what you all the new data, several parts of this script may need to
    ``` model.init_q_geo(q_geo_sch)```
 
 5. Add it to the list of variables to save
-   ``` lst = [model.S,
-          model.B,
-          model.mask,
-          model.q_geo_sch,
-          model.T_surface,
-          model.adot,
-          model.u_ob,
-          model.v_ob,
-          model.U_mask,
-          model.lat_mask]
-```
+
 
