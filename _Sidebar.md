@@ -6,7 +6,7 @@
 
 [Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
 
-[Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_var)
+[Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_var.py)
 
 [Generate Submeshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh)
 
