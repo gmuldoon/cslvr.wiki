@@ -26,6 +26,9 @@ Depending on what you all the new data, several parts of this script may need to
 5. Add it to the list of variables to save
 
    ``` lst = [model.S,
+             model.B,
+             model.mask,
+             model.q_geo_sch,
           model.B,
           model.mask,
           model.q_geo_sch,
