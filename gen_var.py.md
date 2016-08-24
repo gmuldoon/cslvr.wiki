@@ -20,8 +20,7 @@ Depending on what you all the new data, several parts of this script may need to
    ``` model.init_q_geo(q_geo_sch)```
 
 5. Add it to the list of saved variables
-   ``` bash
-   lst = [model.S,
+   ```lst = [model.S,
           model.B,
           model.mask,
           model.q_geo_sch,
