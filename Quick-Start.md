@@ -16,4 +16,6 @@ The most important scripts are:
 
 4. **data_assimilation.py**: This script evaluates the physics of the model and inverts for basal traction.
 
-See the documentation on the individual scripts to learn more about how they can be edited to suit a particular use case.
+See the documentation on the individual scripts to learn more about how they can be edited to suit a particular use case. These scripts can be edited and renamed anything. 
+
+They need to be run in the order indicated above, and only need to be re-run if there has been a change in an earlier script. For example, a single mesh file generated in gen_mesh.py can be reused with different data from variations in gen_vars.py. It is not necessary to rerun gen_mesh.py after changing gen_vars.py. 
