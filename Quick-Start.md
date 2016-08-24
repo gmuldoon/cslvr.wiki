@@ -14,7 +14,7 @@ The most important scripts are:
 
 3. **gen_submeshes.py**: This script makes a few useful submeshes to expedite later calculations. This script is serial.
 
-4. **data_assimilation.py**: This script evaluates the physics of the model and inverts for basal traction.
+4. **data_assimilation.py**: This script evaluates the physics of the model and inverts for basal traction. This script is parallel
 
 See the documentation on the individual scripts to learn more about how they can be edited to suit a particular use case. These scripts can be edited and renamed anything. 
 
