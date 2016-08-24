@@ -4,7 +4,7 @@
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
-[Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh)
+[Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
 
 [Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_var)
 
