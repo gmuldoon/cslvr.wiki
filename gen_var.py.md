@@ -27,7 +27,6 @@ Depending on what you all the new data, several parts of this script may need to
 
    ``` 
    lst = [model.S,
-
           model.B,
 
           model.mask,
