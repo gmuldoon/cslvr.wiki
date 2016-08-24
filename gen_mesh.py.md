@@ -1,5 +1,7 @@
 # Overview
-This script creates the finite element mesh for the model. Note different versions of this script may have alternate names, such as gen_thwaites_mesh.py or gen_thwaites_mesh_basin.py. It runs in serial and outputs a file to out_dir/mesh_name, as specified at the top of the script. By default, out_dir is dump/meshes/. Output files are in .geo, .msh, and .xml.gz format. Gmsh (and other programs) can be used to look at finished mesh. 
+This script creates the finite element mesh for the model. Note different versions of this script may have alternate names, such as gen_thwaites_mesh.py or gen_thwaites_mesh_basin.py. 
+
+It runs in serial and outputs a file to out_dir/mesh_name, as specified at the top of the script. By default, out_dir is dump/meshes/. Output files are in .geo, .msh, and .xml.gz format. Gmsh (and other programs) can be used to look at finished mesh. 
 
 This script uses the DataFactory class to get basal topography and surface velocity data. Functions to retrieve data from other sources can be added to cslvr/data_factory.py to be used in a new mesh. This script is also where the domain of the model and size of the mesh are set.
 
