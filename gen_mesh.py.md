@@ -5,6 +5,8 @@ It runs in serial and outputs a file to out_dir/mesh_name, as specified at the t
 
 This script uses the DataFactory class to get basal topography and surface velocity data. Functions to retrieve data from other sources can be added to cslvr/data_factory.py to be used in a new mesh. This script is also where the domain of the model and size of the mesh are set.
 
+
+
 #Define the domain
 This can be done in two ways in the existing code, at least in Antarctica.
 
@@ -29,6 +31,8 @@ m.intersection(new_cont)
 ```
 
 
+
+
 #Set the mesh size
 ## Grounded ice
 The ```dbm.rescale_field()``` function is used to determine the size of the mesh. It takes inputs umin and umax, which are sizes in meters indicating the smallest and largest boxes the mesh will create. The mesh resulting from running this script can be examined to check the appropriateness of these values for your problem.
@@ -38,6 +42,8 @@ The ```dbm.data['ref'][shf]``` function controls the size of the mesh over float
 
 ## Ice slopes
 The ```dbm.data['ref'][slp]``` function puts a limit in meters on the refinement of slopes. It can be used to limit the "pointiness" of mountains to make them more or less realistic.
+
+
 
 #Change topography or velocity boundaries
 By default, the model uses Bedmap2 and MEaSUREs InSAR velocities as boundary conditions. These are loaded by this script to generate them mesh. To change the input data for one of these fields, it is necessary to edit the lines
