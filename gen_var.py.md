@@ -1,6 +1,8 @@
 ## Overview
 
-This script puts data on the previously-generated mesh, in effect changing it from a brick into a relatic ice sheet. The data includes surface and bed geometries, ice temperature and velocity, subglacial geothermal flux, surface accumulation, etc. This is the place to change the input data fields if desired. This script can be run in parallel.
+This script puts data on the previously-generated mesh, in effect changing it from a brick into a relatic ice sheet. The data includes surface and bed geometries, ice temperature and velocity, subglacial geothermal flux, surface accumulation, etc. This is the place to change the input data fields if desired. 
+
+This script can be run in parallel. It may have other names as well, such as gen_thwaites_vars_basin.py.
 
 ##Change input data
 As described in the documentation for generating a mesh, new data sources can be introduced by the user. The data files can be placed in the data/[Location] directory in the cslvr home directory. A new function must then be added to cslvr/data_factory.py with a description of the data. Use other functions in data_factory.py as a guide.
