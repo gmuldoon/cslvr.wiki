@@ -1,7 +1,7 @@
 # Overview
-This script creates the finite element mesh for the model. It runs in serial and outputs a file to out_dir/mesh_name, as specified at the top of the script. By default, out_dir is dump/meshes/. Output files are in .geo, .msh, and .xml.gx format. Gmsh (and other) programs can be used to look at finished mesh. 
+This script creates the finite element mesh for the model. Note different versions of this script may have alternate names, such as gen_thwaites_mesh.py or gen_thwaites_mesh_basin.py. It runs in serial and outputs a file to out_dir/mesh_name, as specified at the top of the script. By default, out_dir is dump/meshes/. Output files are in .geo, .msh, and .xml.gz format. Gmsh (and other programs) can be used to look at finished mesh. 
 
-This script uses the DataFactory class to get the data. New data can be added to cslvr/cslvr/data_factory.py to be used in a new mesh. This script is also where the domain of the model is set.
+This script uses the DataFactory class to get basal topography and surface velocity data. Functions to retrieve data from other sources can be added to cslvr/data_factory.py to be used in a new mesh. This script is also where the domain of the model and size of the mesh are set.
 
 #Define the domain
 This can be done in two ways in the existing code, at least in Antarctica.
@@ -43,6 +43,6 @@ By default, the model uses Bedmap2 and MEaSUREs InSAR velocities as boundary con
 measure = DataFactory.get_ant_measures(res=900)
 bedmap2 = DataFactory.get_bedmap2()
 ```
-Other existing options can be seen in cslvr/cslvr/data_factory.py.
+Other existing options can be seen in cslvr/data_factory.py.
 
 To use data not currently available in DataFactory, it's necessary to create a new entry in data_factory.py. It is best to use other entries in data_factory.py as a guide on how to do this. The new entry must include appropriate information for the new data's map projection, for example. See ```get_bedmap2()``` in  data_factory.py for an example entry.
