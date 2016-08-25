@@ -2,7 +2,7 @@
 
 [Installation](https://github.com/gmuldoon/cslvr/wiki/Installation)
 
-[Model Description] (https://github/gmuldoon/cslvr/wiki/Model)
+[Model Description] (https://github.com/gmuldoon/cslvr/wiki/Model)
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
