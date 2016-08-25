@@ -2,6 +2,8 @@
 
 [Installation](https://github.com/gmuldoon/cslvr/wiki/Installation)
 
+[Model Description] (https://github/gmuldoon/cslvr/wiki/Model)
+
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
 [1. Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
