@@ -16,10 +16,10 @@ This can be done in two ways in the existing code, at least in Antarctica.
 
 The code is available for either method. Be sure to comment out the method not in use.
 
-##Basin domain
+##1. Basin domain
 The NASA-defined catchments are available online [here](http://icesat4.gsfc.nasa.gov/cryo_data/ant_grn_drainage_systems.php). They are called by number in the ```GetBasin()``` function in the gen_mesh.py script.
 
-## Box domain
+##2. Box domain
 Alternatively, a new contour can be drawn using coordinates for the corners of a box. This is available in the script as
 ```bash
 new_cont = array([[x1, y1],
