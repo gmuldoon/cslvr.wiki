@@ -6,7 +6,7 @@
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
-[IPython Documentation]((https://github.com/gmuldoon/cslvr/wiki/IPython-Documentation)
+[IPython Documentation](https://github.com/gmuldoon/cslvr/wiki/IPython-Documentation)
 
 [1. Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
 
