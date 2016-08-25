@@ -2,10 +2,10 @@
 [Overview](#overview)  
 [Define the Domain](#define-the-domain)  
 [Set the mesh size](#set-the-mesh-size)  
-[Change topography or velocity boundaries](#change-topography-or-velocity-boundaries) 
-[Change number of vertical layers](#change-number-of-vertical-layers)    
-<a name="headers"/>
-## Headers
+[Change topography or velocity boundaries](#change-topography-or-velocity-boundaries)  
+[Change number of vertical layers](#change-number-of-vertical-layers)
+
+
 
 
 # Overview
