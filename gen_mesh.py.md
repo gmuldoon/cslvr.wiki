@@ -1,3 +1,13 @@
+##### Table of Contents  
+[Overview](#overview)  
+[Define the Domain](#define-the-domain)  
+[Set the mesh size](#set-the-mesh-size)  
+[Change topography or velocity boundaries](#change-topography-or-velocity-boundaries) 
+[Change number of vertical layers](#change-number-of-vertical-layers)    
+<a name="headers"/>
+## Headers
+
+
 # Overview
 This script creates the finite element mesh for the model. Note different versions of this script may have alternate names, such as gen_thwaites_mesh.py or gen_thwaites_mesh_basin.py. 
 
