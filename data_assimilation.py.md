@@ -7,13 +7,13 @@ This script can be run in parallel and is where the model physics are evaluated.
 ```
 wop_kwargs = {'max_iter'            : 350,
               'bounds'              : (0.0, 100.0),
-              **'method'              : 'l_bfgs_b',**
+              'method'              : 'l_bfgs_b',
               'adj_save_vars'       : w_opt_save_vars,
               'adj_callback'        : None}
 
 uop_kwargs = {'control'             : d3model.beta,
               'bounds'              : (1e-5, 1e7),
-              '**method'              : 'l_bfgs_b',**
+              'method'              : 'l_bfgs_b',
               'max_iter'            : 1000,
               'adj_save_vars'       : u_opt_save_vars,
               'adj_callback'        : None,
