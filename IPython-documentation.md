@@ -112,3 +112,5 @@ DataFactory.filename                DataFactory.get_bedmap2             DataFact
 DataFactory.get_ant_measures        DataFactory.get_gre_measures        DataFactory.get_searise             
 DataFactory.get_bamber              DataFactory.get_gre_qgeo_fox_maule  DataFactory.mro 
 ```
+
+##Imshow()
