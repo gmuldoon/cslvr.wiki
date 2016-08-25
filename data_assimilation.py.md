@@ -113,6 +113,7 @@ This can be achieved manually in the following way:
 
 ## Balance velocity smoothing
 The balance velocity function includes an input parameter, κ, which is the surface smoothing raduys in units of ice thickness. A typical value is κ = 0.5, however this is a tunable parameter. It can be edited in the following line:
+
 ``` bv = BalanceVelocity(bedmodel, kappa=5.0) ```
 
 Additional information about this function can be found in cslvr/balancevelocity.py.
