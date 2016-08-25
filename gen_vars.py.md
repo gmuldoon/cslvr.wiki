@@ -72,7 +72,7 @@ qgeo_n_v = q_geo_n.vector().array()
 qgeo_v = model.q_geo.vector().array()
 qgeo_v[qgeo_n_v != 1e6] = qgeo_n_v[qgeo_n_v != 1e6]
 ```
-This method replaces the larger dataset, qgeo_v, with data from the small dataset, qgeo_n_v, wherever the latter is not equal to 1e6. The value 1e6 was chosen because this method is not able to look for NANs, so qgeo_n_v was set to equal 1e6 wherever it was NAN. This was done previously in cslvr/datafactory.py under the function ```get_qgeo_schroeder()```.
+This method replaces the larger dataset, qgeo_v, with data from the small dataset, qgeo_n_v, wherever the latter is not equal to 1e6. The value 1e6 was chosen because this method is not able to look for NANs, so qgeo_n_v was set to equal 1e6 wherever it was NAN. This was done previously in cslvr/datafactory.py under the function ```get_qgeo_schroeder()```:
 ``` 
 # retrieve data :
     x       = array(data.variables['eastings'][:])
