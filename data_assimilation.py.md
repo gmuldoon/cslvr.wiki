@@ -68,7 +68,8 @@ This can be achieved manually in the following way:
 
 2. Create a separate version of data_assimilation.py (perhaps called data_assimilation_E.py).
 
-3. In data_assimilation_E.py, add _E_ to the list of variables to save after adjoining:
+**In data_assimilation_E.py:**
+3. Add _E_ to the list of variables to save after adjoining:
    ```
    adj_save_vars = [d3model.T,
                      d3model.W,
