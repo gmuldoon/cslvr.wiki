@@ -4,10 +4,10 @@
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
-[Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
+[1. Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
 
-[Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_vars.py)
+[2. Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_vars.py)
 
-[Generate Submeshes](https://github.com/gmuldoon/cslvr/wiki/gen_submeshes.py)
+[3. Generate Submeshes](https://github.com/gmuldoon/cslvr/wiki/gen_submeshes.py)
 
-[Data Assimilation](https://github.com/gmuldoon/cslvr/wiki/data_assimilation.py)
+[4. Data Assimilation](https://github.com/gmuldoon/cslvr/wiki/data_assimilation.py)
