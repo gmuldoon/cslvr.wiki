@@ -44,11 +44,11 @@ Glen's flow law states that
 
 where ε is strain rate, τ is shear stress, _n_ is the creep exponent (usually assumed to equal 3) and _A_ is the creep constant. _A_ has the form of the Arrhenius equation and depends on ice temperature and fabric:
 
-A = A0 exp(Q/(RT))
+A = A0 exp[Q/(RT)]
 
 where _A0_ is a prefactor, _T_ is kelvin temperature, _Q_ is the activation energy for creep, and R is the universal gas constant. In this case, we had an additional term called _E_ for fitting the inversion:
 
-A = E A0 exp(Q/(RT))
+A = E A0 exp[Q/(RT)]
 
 _E_ is known as an enhancement factor.
 
