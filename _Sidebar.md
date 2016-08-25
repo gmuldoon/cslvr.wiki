@@ -6,6 +6,8 @@
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
+[IPython Documentation]((https://github.com/gmuldoon/cslvr/wiki/IPython-Documentation)
+
 [1. Generate Meshes](https://github.com/gmuldoon/cslvr/wiki/gen_mesh.py)
 
 [2. Generate Variables](https://github.com/gmuldoon/cslvr/wiki/gen_vars.py)
