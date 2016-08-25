@@ -22,11 +22,28 @@ uop_kwargs = {'control'             : d3model.beta,
 ## Restart
 
 ## Assimilating for Enhancement factor, _E_
-It is possible (though untested) that alternately inverting for the basal traction, $\beta$, under grounded ice and the ice flow enhancement factor, _E_, over ice shelves, will improve the inversion. This can be done through manual iteration of the code described below.
+It is possible (though untested) that alternately inverting for the basal traction, β, under grounded ice and the ice flow enhancement factor, _E_, over ice shelves, will improve the inversion. This can be done through manual iteration of the code described below.
 
 Glen's flow law states that 
-[[images/glen_flow.png]] 
-where ε is strain rate, τ is shear stress, _n_ is the creep exponent (usually assumed to equal 3) and _A_ is the creep constant. _A_ depends on ice temperature and fabric and is usually expressed as:
-[[images/glen_a.png]]
+
+ε' = A τ^n
+
+where ε is strain rate, τ is shear stress, _n_ is the creep exponent (usually assumed to equal 3) and _A_ is the creep constant. _A_ has the form of the Arrhenius equation and depends on ice temperature and fabric:
+
+A = A0 exp(Q/(RT))
+
+where _A0_ is a prefactor, _T_ is kelvin temperature, _Q_ is the activation energy for creep, and R is the universal gas constant. In this case, we had an additional term called _E_ for fitting the inversion:
+
+A = E A0 exp(Q/(RT))
+
+_E_ is known as an enhancement factor.
+
+Because there is no basal traction, _β_, over the ice shelves, the inversion for _β_ cannot be performed there. However, an inversion for _E_ is possible over the ice shelves. It's therefore possible to improve the overall inversion by combining the two in tandem:
+
+1. Optimize J(u,β) so that _β_ is smooth and u matches observations. 
+
+2. Optimize _E_ in the same way and calculate corresponding _β_ at the grounding line.
+
+3. Repeat steps 1 and 2 until _E_ and _β_ are not changing. 
 
  
