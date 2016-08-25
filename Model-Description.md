@@ -19,14 +19,8 @@ This is a layman's description of how the model inverts for basal traction. See 
 ##Notes
 The Blatter-Pattyn method is used to invert for β because it is lower computational cost than Full Stokes. Full Stokes is used for the thermomechanical coupling because it solves for pressure and therefore provides a more accurate energy solution.
 
-mask is the area not kept
 
-Mesh Generator -- creates outline of AIS
-
-extrude in gen_mesh: n_layers = 10 (can be changed)
 
 documentation on how I did geothermal or for scaling a param: bedmap1['new_gf'] = gfhsr*n
 
 imshow()
-
-Output file on wiki
