@@ -1,4 +1,3 @@
-# Using ipython for documentation
 Ipython can be used to look at basic code documentation which may be helpful when exploring the model functionality. Portions of the code can be run in ipython and then those functions are available in help. For example, running the first portion of gen_thwaites_mesh.py in ipython:
 
 ```
