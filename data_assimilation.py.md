@@ -26,4 +26,7 @@ It is possible (though untested) that alternately inverting for the basal tracti
 
 Glen's flow law states that $\epsilon$ = $A$ $\tau^n$ where $\epsilon$ is strain rate, $\tau$ is shear stress, $n$ is the creep exponent (usually assumed to equal 3) and $A is the creep constant. $A$ depends on ice temperature and fabric and is usually expressed as:
 $ A = A_0 exp(\frac{Q}{RT_h}) $
+A = A_0 exp(\frac{Q}{RT_h})​
+
+
  
