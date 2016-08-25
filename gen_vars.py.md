@@ -41,3 +41,6 @@ Depending on what you all the new data, several parts of this script may need to
    ```
 
 Note: It's easiest to not change the name of the field in the list. If the name is changed, it needs to be updated during initialization in data_assimilation.py and potentially gen_submeshes.py depending on which field was changed. 
+
+## Stitch together data
+geothermal or for scaling a param: bedmap1['new_gf'] = gfhsr*n
