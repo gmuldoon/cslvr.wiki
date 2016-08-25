@@ -1,8 +1,8 @@
 [Home](https://github.com/gmuldoon/cslvr/wiki)
 
-[Installation](https://github.com/gmuldoon/cslvr/wiki/Installation)
-
 [Model Description] (https://github.com/gmuldoon/cslvr/wiki/Model-Description)
+
+[Installation](https://github.com/gmuldoon/cslvr/wiki/Installation)
 
 [Quick Start](https://github.com/gmuldoon/cslvr/wiki/Quick-Start)
 
