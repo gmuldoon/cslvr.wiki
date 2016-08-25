@@ -25,8 +25,6 @@ uop_kwargs = {'control'             : d3model.beta,
 It is possible (though untested) that alternately inverting for the basal traction, $\beta$, under grounded ice and the ice flow enhancement factor, $E$ over ice shelves, will improve the inversion. This can be done through manual iteration of the code described below.
 
 Glen's flow law states that $\epsilon$ = $A$ $\tau^n$ where $\epsilon$ is strain rate, $\tau$ is shear stress, $n$ is the creep exponent (usually assumed to equal 3) and $A is the creep constant. $A$ depends on ice temperature and fabric and is usually expressed as:
-[img]http://www.sciweavers.org/tex2img.php?eq=%20A%20%3D%20A_0%20exp%28%5Cfrac%7BQ%7D%7BRT_h%7D%29%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0[/img]
-A = A_0 exp(\frac{Q}{RT_h})​
-<img src="http://latex.codecogs.com/gif.latex?
+[](images/glen-a.png)
 
  
