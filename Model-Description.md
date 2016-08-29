@@ -12,7 +12,7 @@ This is a layman's description of how the model inverts for basal traction. See 
 
 4. Invert for β
 
-   _This iterative process is run for ~ 10,000 iterations to be sure it converges._
+   _This iterative process is run for hundreds of iterations to be sure it converges._
 
 5. Repeat steps 2-4 ~10 times for convergence.
 
