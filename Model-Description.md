@@ -14,7 +14,7 @@ This is a layman's description of how the model inverts for basal traction. See 
 
    _This iterative process is run for ~ 10,000 iterations to be sure it converges._
 
-5. Repeat steps 2-3 ~10 times for convergence.
+5. Repeat steps 2-4 ~10 times for convergence.
 
 ##Notes
 The Blatter-Pattyn method is used to invert for β because it is lower computational cost than Full Stokes. Full Stokes is used for the thermomechanical coupling because it solves for pressure and therefore provides a more accurate energy solution.
