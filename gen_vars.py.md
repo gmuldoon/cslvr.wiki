@@ -6,7 +6,7 @@
 
 ## Overview
 
-This script puts data on the previously-generated mesh, in effect changing it from a brick into a relatic ice sheet. The data includes surface and bed geometries, ice temperature and velocity, subglacial geothermal flux, surface accumulation, etc. This is the place to change the input data fields if desired. 
+This script puts data on the previously-generated mesh, in effect changing it from a brick into a realistic ice sheet. The data includes surface and bed geometries, ice temperature and velocity, subglacial geothermal flux, surface accumulation, etc. This is the place to change the input data fields if desired. 
 
 This script can be run in parallel. It may have other names as well, such as gen_thwaites_vars_basin.py.
 
