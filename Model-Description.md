@@ -1,6 +1,6 @@
 ##Overview 
 
-This is a layman's description of how the model inverts for basal traction. See Evan Cumming's MS Thesis at the University of Montana for complete details.
+This is a layman's description of how the model inverts for basal traction. See Evan Cummings's MS Thesis at the University of Montana for complete details.
 
 1. Initial values of θ (energy) and β (basal traction) are estimated from the Shallow Ice Approximation and surface temperature (which gives a rate factor).
 
