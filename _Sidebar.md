@@ -17,3 +17,5 @@
 [4. Data Assimilation](https://github.com/gmuldoon/cslvr/wiki/data_assimilation.py)
 
 [Output Files](https://github.com/gmuldoon/cslvr/wiki/Output-Files)
+
+[FAQ](https://github.com/gmuldoon/cslvr/wiki/FAQ)
