@@ -1,4 +1,4 @@
-1. 
+## 1. 
 ISSUE:
 *** -------------------------------------------------------------------------
 *** Error: Unable to successfully call PETSc function 'KSPSolve'.
@@ -9,21 +9,21 @@ ISSUE:
 SOLUTION:
 Out of memory: run in parallel or on a computer with more memory
 
-2. 
+## 2. 
 ISSUE:
 ImportError: libdolfin.so.1.6: cannot open shared object file: No such file or directory
 
 SOLUTION:
 - Make sure $PATH is as above
 
-3. 
+## 3. 
 ISSUE:
 execvp error on file data_assimilation.py (No such file or directory)
 
 SOLUTION:
 - Did you remember the “python” command in your execution command?
 
-4. 
+## 4. 
 ISSUE:
 When installing pyipopt
 In file included from src/callback.c:36:0:
@@ -32,7 +32,7 @@ src/hook.h:5:29: fatal error: IpStdCInterface.h: No such file or directory
 SOLUTION:
 Did you sudo make install ipopt first?
 
-5. 
+## 5. 
 ISSUE:
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
@@ -50,7 +50,7 @@ SOLUTION: It doesn’t like the number of processors, most likely. It doesn’t 
 
 Note: 12 is also quicker than 16 even in the first few stages.
 
-6. 
+## 6. 
 ISSUE:
 [PyIPOPT] Ipopt will use Hessian approximation.
 
@@ -65,7 +65,7 @@ SOLUTION: libhsl has the wrong name.
 > ln -s /usr/local/lib/libcoinhsl.so /usr/local/lib/libhsl.so
 > 
 
-7. 
+## 7. 
 ISSUE: Input Error: Incorrect objective type
 
 SOLUTION: This is a problem with Metis. Unsure what exactly.
@@ -73,7 +73,7 @@ SOLUTION: This is a problem with Metis. Unsure what exactly.
 > grep -r metis .
 Everywhere metis appears, change it to ‘amd’
 
-8. 
+## 8. 
 ISSUE: Not advancing past 
 ::: solving hydrostatic pressure :::
 ::: vertically integrating function :::
